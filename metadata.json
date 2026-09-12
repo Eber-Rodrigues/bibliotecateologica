@@ -1,0 +1,6 @@
+{
+  "name": "Biblioteca Teológica",
+  "description": "Biblioteca teológica pessoal e base de conhecimento em Português de Portugal com pesquisa, referências bíblicas ARA e organização por categorias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
